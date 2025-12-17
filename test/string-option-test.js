@@ -8,7 +8,7 @@ describe("Testing 'storeAsString' option", function(){
     it("Should show that the key is of type object", function(done){
         var JSONbig = require('../index');
         var result = JSONbig.parse(key);
-        expect(typeof result.key).to.equal("object");
+        expect(typeof result.key).to.equal("bigint");
         done();
     });
 

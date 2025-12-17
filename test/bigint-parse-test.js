@@ -1,7 +1,7 @@
 var mocha = require('mocha'),
   assert = require('chai').assert,
-  expect = require('chai').expect,
-  BigNumber = require('bignumber.js');
+  expect = require('chai').expect;
+
 describe('Testing native BigInt support: parse', function () {
   if (typeof BigInt === 'undefined') {
     console.log('No native BigInt');
