@@ -3,6 +3,7 @@
   "version": "1.1.0",
   "description": "JSON.parse with bigint support and correct handling of scientific notation",
   "main": "index.js",
+  "types": "index.d.ts",
   "files": [
     "index.js",
     "lib/parse.js",
